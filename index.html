@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ROADSTER X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="load">LOADING ROADSTER X...</div>
+<canvas id="c"></canvas>
+<div id="hud" class="hidden">
+<div id="top"><div id="mode">DRIVE</div><div id="mission"></div></div>
+<canvas id="map" width="150" height="150"></canvas>
+<div id="dash">
+<div><b id="spd">0</b><small>KM/H</small></div>
+<div><b id="alt">0</b><small>ALT M</small></div>
+<div><b id="vs">0</b><small>V/S M/S</small></div>
+<div><b id="hdg">N</b><small id="hd2">0</small></div>
+<div><b id="bat">100</b><small>BATTERY % (SIM)</small></div>
+</div>
+<div id="warn"></div>
+</div>
+<div id="toast"></div>
+<div id="menu">
+<h1>ROADSTER X</h1>
+<h2>FUTURISTIC ELECTRIC VEHICLE SIMULATOR</h2>
+<p>BEYOND THE ROAD. ABOVE THE LIMITS.</p>
+<button onclick="startPlay(false)">START DRIVING</button>
+<button onclick="startPlay(true)">FREE FLIGHT</button>
+<button onclick="showMissions()">MISSIONS</button>
+<button onclick="showGarage()">GARAGE</button>
+<button onclick="showSettings()">SETTINGS</button>
+<button onclick="showHelp()">HOW TO PLAY</button>
+<small>Fan-made fiction inspired by the Tesla Roadster. Flying mode is a fictional feature. Not an official Tesla product.</small>
+</div>
+<div id="panel" class="hidden"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
